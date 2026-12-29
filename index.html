@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LupaNet: entenda por que o Wi-Fi está ruim em casa</title>
+<meta name="description" content="App Android grátis de diagnóstico de Wi-Fi: sinal ao vivo, canais, teste por cômodo, ping, DNS e segurança.">
+<meta name="theme-color" content="#0B63CE">
+<link rel="icon" href="assets/icon.png" type="image/png">
+<link rel="stylesheet" href="styles.css">
+<script src="config.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="nav">
+  <a class="brand" href="#topo"><img src="assets/icon.png" alt="" width="40" height="40">LupaNet</a>
+  <nav aria-label="Seções"><a href="#recursos">Recursos</a><a href="#instalar">Instalar</a><a href="#perguntas">Perguntas</a></nav>
+  <a class="btn small" data-apk href="https://github.com/Brianlucca/lupanet/releases/latest/download/lupanet.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar</a>
+</header>
+<main id="conteudo">
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Por que a internet está ruim em casa?</h1>
+      <p class="lead">LupaNet olha o seu Wi-Fi de perto: sinal, canal, cômodos, ping e segurança, com dicas do que fazer.</p>
+      <div class="cta"><a class="btn" data-apk href="https://github.com/Brianlucca/lupanet/releases/latest/download/lupanet.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a><a class="link" href="#instalar">Como instalar</a></div>
+      <p class="meta">Versão <span data-version>1.0.0</span> · Android 7 ou mais novo, cerca de 96 MB, grátis<span data-downloads hidden></span></p>
+      <a class="news-link" href="#novidades" data-news hidden>Ver o que mudou nesta versão</a>
+    </div>
+    <figure class="hero-shot"><div class="phone" role="img" aria-label="Ilustração: nota 82 de 100, rede atual, sinal e dica principal"><div class="screen" aria-hidden="true"><b class="app-title">LupaNet</b>
+<div class="card center"><div class="ring" style="--v:82"><strong>82</strong><small>de 100</small></div>
+<b>Casa_Exemplo</b><span class="good">✓ -54 dBm, sinal ótimo</span></div>
+<div class="card"><b>Dica principal</b><small>Há redes vizinhas disputando o seu canal. Troque o canal nas configurações do roteador.</small></div>
+<div class="fake-btn">Verificar minha rede</div><div class="tabs"><span class=on>Início</span><span>Sinal</span><span>Canais</span><span>Testes</span><span>Mais</span></div></div></div><figcaption>Ilustração com dados fictícios</figcaption></figure>
+  </div>
+</section>
+
+<section class="news wrap" id="novidades" aria-labelledby="h-novidades" data-news hidden>
+  <h2 id="h-novidades">Novidades da versão <span data-version>1.0.0</span></h2>
+  <ul></ul>
+</section>
+
+<section class="features wrap" id="recursos" aria-labelledby="h-recursos">
+  <h2 id="h-recursos">O que ele faz por você</h2>
+<article class="feature" id="sinal"><div class="copy"><p class="kicker">Sinal ao vivo</p><h3>Veja onde o Wi-Fi some.</h3><p>O sinal aparece em dBm (a força do Wi-Fi: quanto mais perto de zero, melhor), atualizado na hora, com uma palavra para dizer se está ótimo, bom, fraco ou ruim. Ande pela casa e acompanhe a perda em relação ao melhor ponto.</p></div><figure class="stage"><div class="phone" role="img" aria-label="Ilustração: leitura de sinal em dBm com gráfico"><div class="screen" aria-hidden="true"><b class="app-title">Sinal</b>
+<div class="card center"><small>Casa_Exemplo</small><strong class="huge">-61<i> dBm</i></strong><span class="good">✓ Bom</span><div class="bar"><i style="width:68%"></i></div></div>
+<div class="card"><small>Nos últimos instantes</small><svg class="graph" viewBox="0 0 200 70"><path class="grid" d="M0 18H200M0 44H200"/><path class="line" d="M0 22L20 18L40 24L60 20L80 34L100 46L120 40L140 30L160 33L180 28L200 31"/></svg><small>Perda em relação ao melhor: 7 dB</small></div>
+<div class="fake-btn">Salvar neste cômodo</div><div class="tabs"><span>Início</span><span class=on>Sinal</span><span>Canais</span><span>Testes</span><span>Mais</span></div></div></div><figcaption>Ilustração com dados fictícios</figcaption></figure></article>
+<article class="feature" id="comodos"><div class="copy"><p class="kicker">Cômodo por cômodo</p><h3>Descubra o pior canto e teste outro lugar para o roteador.</h3><p>Salve a leitura de cada cômodo e o pior fica em destaque. Para o roteador, meça antes, mude de lugar, meça depois no mesmo ponto e compare.</p></div><figure class="stage"><div class="phone" role="img" aria-label="Ilustração: lista de cômodos com o pior sinal em destaque"><div class="screen" aria-hidden="true"><b class="app-title">Cômodos</b>
+<div class="card room"><b>Sala</b><span class="good">✓ -52 dBm, ótimo</span></div>
+<div class="card room"><b>Cozinha</b><span class="good">✓ -64 dBm, bom</span></div>
+<div class="card room"><b>Escritório</b><span class="mid">! -72 dBm, fraco</span></div>
+<div class="card room worst"><b>Quarto dos fundos</b><span class="bad">✕ -81 dBm, ruim</span><small>Pior sinal da casa</small></div><div class="tabs"><span>Início</span><span class=on>Sinal</span><span>Canais</span><span>Testes</span><span>Mais</span></div></div></div><figcaption>Ilustração com dados fictícios</figcaption></figure></article>
+<article class="feature" id="canais"><div class="copy"><p class="kicker">Canais e interferência</p><h3>Saia do canal lotado.</h3><p>Gráfico das redes por canal, sugestão de melhor canal e melhor banda (2,4, 5 ou 6 GHz, conforme o que o seu celular e o roteador alcançam) e uma recomendação. A troca é feita por você, nas configurações do roteador.</p></div><figure class="stage"><div class="phone" role="img" aria-label="Ilustração: gráfico de redes por canal e canal recomendado"><div class="screen" aria-hidden="true"><b class="app-title">Canais</b>
+<div class="seg"><span class="on">2,4 GHz</span><span>5 GHz</span><span>6 GHz</span></div>
+<div class="card"><small>Melhor canal</small><strong class="huge">11</strong></div>
+<div class="card"><small>Redes por canal</small><svg class="graph" viewBox="0 0 200 90"><path class="grid" d="M0 82H200"/><path class="s1" d="M10 82Q45-6 80 82"/><path class="s2" d="M30 82Q65 34 100 82"/><path class="s3" d="M108 82Q143 24 178 82"/><path class="mine" d="M24 82Q59 8 94 82"/><text x="44" y="16">Sua rede</text></svg><div class="axis"><span>1</span><span>6</span><span>11</span></div></div>
+<div class="card"><b>Interferência</b><small>Recomendação: mude o roteador para o canal 11.</small></div><div class="tabs"><span>Início</span><span>Sinal</span><span class=on>Canais</span><span>Testes</span><span>Mais</span></div></div></div><figcaption>Ilustração com dados fictícios</figcaption></figure></article>
+<article class="feature" id="testes"><div class="copy"><p class="kicker">Ping, DNS e usos</p><h3>Sua internet aguenta?</h3><p>Meça ping, jitter (o quanto o ping oscila) e perda de pacotes, compare o tempo de resposta de servidores DNS e veja um veredito para vídeo em 4K, jogo online e videochamada. A velocidade é testada em sites de terceiros que abrem dentro do app; o resultado só é salvo quando você toca em Salvar e confirma.</p></div><figure class="stage"><div class="phone" role="img" aria-label="Ilustração: ping, jitter, perda e veredito para vídeo, jogo e chamada"><div class="screen" aria-hidden="true"><b class="app-title">Testes</b>
+<div class="card"><small>Ping médio</small><strong class="huge">24<i> ms</i></strong><span class="good">✓ Resposta rápida</span></div>
+<div class="pair"><div class="card"><small>Jitter</small><b>4 ms</b></div><div class="card"><small>Perda</small><b>0%</b></div></div>
+<div class="card room"><b>Vídeo em 4K</b><span class="good">✓ Sim</span></div>
+<div class="card room"><b>Jogo online</b><span class="good">✓ Sim</span></div>
+<div class="card room"><b>Videochamada</b><span class="mid">! Talvez</span></div><div class="tabs"><span>Início</span><span>Sinal</span><span>Canais</span><span class=on>Testes</span><span>Mais</span></div></div></div><figcaption>Ilustração com dados fictícios</figcaption></figure></article>
+<article class="feature" id="seguranca"><div class="copy"><p class="kicker">Nota e segurança</p><h3>Uma nota de 0 a 100 e o que fazer.</h3><p>A nota considera sinal, canal, segurança e, quando medido, o ping. O app avisa sobre rede aberta, WEP, WPA antigo, WPS ligado e rede aberta com o mesmo nome da sua.</p></div><figure class="stage"><div class="phone" role="img" aria-label="Ilustração: alerta de WPS ligado e relatório em PDF"><div class="screen" aria-hidden="true"><b class="app-title">Segurança</b>
+<div class="card"><b>Casa_Exemplo</b><small>Proteção WPA2</small></div>
+<div class="card worst-mid"><span class="mid">! Atenção</span><small>O WPS está ligado no roteador e facilita invasões. Desligue-o.</small></div>
+<div class="card"><b>Relatório em PDF</b><small>Rede atual, nota, segurança, cômodos, testes e histórico.</small></div>
+<div class="fake-btn">Gerar e compartilhar</div><div class="tabs"><span>Início</span><span>Sinal</span><span>Canais</span><span>Testes</span><span class=on>Mais</span></div></div></div><figcaption>Ilustração com dados fictícios</figcaption></figure></article>
+  <ul class="extras">
+    <li><h3>Aparelhos na rede</h3><p>Lista quem respondeu no Wi-Fi. Pode vir incompleta.</p></li>
+    <li><h3>QR Code do Wi-Fi</h3><p>Para a visita entrar sem ditar senha. A senha não é salva.</p></li>
+    <li><h3>Histórico e PDF</h3><p>Gráficos das medições e um relatório para mostrar ao provedor.</p></li>
+    <li><h3>Página do roteador</h3><p>Um atalho abre o endereço do roteador no navegador.</p></li>
+  </ul>
+</section>
+
+<section class="limits wrap" id="limites" aria-labelledby="h-limites">
+  <h2 id="h-limites">O que o Android não deixa fazer</h2>
+  <ul>
+    <li><h3>4 buscas a cada 2 minutos</h3><p>É o limite do sistema para procurar redes. O app mostra quanto falta para atualizar.</p></li>
+    <li><h3>Localização ligada</h3><p>O Android exige a permissão e a localização ligada para ler redes Wi-Fi.</p></li>
+    <li><h3>Só interferência de Wi-Fi</h3><p>Micro-ondas, Bluetooth e outras fontes não entram na conta.</p></li>
+    <li><h3>Aparelhos incompletos</h3><p>Quem está em repouso ou não responde fica fora da lista.</p></li>
+  </ul>
+</section>
+
+<section class="install wrap" id="instalar" aria-labelledby="h-instalar">
+  <h2 id="h-instalar">Instalar leva um minuto</h2>
+  <ol>
+    <li><h3>Baixe no celular</h3><p>Abra esta página no Android e toque em Baixar APK. Se o navegador perguntar, confirme o download.</p></li>
+    <li><h3>Abra o arquivo</h3><p>Toque no aviso de download concluído ou procure <b>lupanet.apk</b> na pasta Downloads.</p></li>
+    <li><h3>Permita a instalação</h3><p>Se o Android bloquear, toque em <b>Configurações</b>, ligue <b>Permitir desta fonte</b> e volte.</p></li>
+    <li><h3>Instale e abra</h3><p>Toque em <b>Instalar</b>. O Android ou o Play Protect podem avisar que o app vem de fora da loja; leia o aviso antes de seguir.</p></li>
+  </ol>
+  <p class="note">Os nomes dos botões mudam um pouco conforme o aparelho. Depois de instalar, pode desligar a permissão.</p>
+</section>
+
+<section class="privacy" aria-labelledby="h-priv">
+  <div class="wrap">
+    <h2 id="h-priv">Sua rede é assunto seu.</h2>
+    <ul>
+      <li><h3>Sem conta</h3><p>Histórico, cômodos e medições ficam só no aparelho.</p></li>
+      <li><h3>Localização</h3><p>É pedida porque o Android a exige para ler redes. O app não guarda onde você está.</p></li>
+      <li><h3>O que usa a rede</h3><p>Ping e DNS falam com servidores na internet, inclusive a checagem automática de conexão. Os sites de velocidade são de terceiros e seguem as próprias políticas.</p></li>
+      <li><h3>Esta página</h3><p>Sem rastreadores e sem cookies. A única consulta externa é ao GitHub, para versão, novidades e downloads.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="faq wrap" id="perguntas" aria-labelledby="h-faq">
+  <h2 id="h-faq">Perguntas</h2>
+<details><summary>É grátis?</summary><p>Sim. O APK é grátis e tem cerca de 96 MB.</p></details>
+<details><summary>Funciona no iPhone?</summary><p>Não. O LupaNet é só para Android, 7 ou mais novo.</p></details>
+<details><summary>Ele melhora o meu Wi-Fi sozinho?</summary><p>Não. Ele mede e sugere. Mudar canal, senha ou o lugar do roteador fica com você.</p></details>
+<details><summary>Ele mede a velocidade da internet?</summary><p>Não com medidor próprio. Você escolhe um site de teste, que abre dentro do app, e pode salvar o resultado.</p></details>
+<details><summary>Precisa de internet?</summary><p>Para ver o sinal e os canais, não. Ping, DNS e teste de velocidade precisam.</p></details>
+<details><summary>Por que o Android pede uma permissão para instalar?</summary><p>Porque o arquivo vem de fora da loja. A permissão vale para o app que abriu o arquivo (por exemplo, o navegador) e você pode desligar depois.</p></details>
+<details><summary>Como atualizo?</summary><p>Baixe o APK mais novo nesta página e instale por cima.</p></details>
+</section>
+
+<section class="final wrap" id="baixar" aria-labelledby="h-final">
+  <div class="final-card">
+    <img src="assets/icon.png" alt="" width="88" height="88" loading="lazy">
+    <h2 id="h-final">Ponha a lupa na sua rede.</h2>
+    <p>Comece pelo cômodo onde a internet mais falha.</p>
+    <a class="btn" data-apk href="https://github.com/Brianlucca/lupanet/releases/latest/download/lupanet.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a>
+    <p class="meta">Versão <span data-version>1.0.0</span> · Android 7 ou mais novo, cerca de 96 MB, grátis<span data-downloads hidden></span></p>
+  </div>
+</section>
+</main>
+<footer class="wrap">
+<nav class="projects" aria-labelledby="h-projetos">
+<h2 id="h-projetos">Conheça meus outros projetos</h2>
+<ul>
+<li><a href="https://cinesorte.com" target="_blank" rel="noopener">CineSorte</a><span>Rede social de filmes e séries: descubra títulos, comente, escreva reviews e faça posts.</span></li>
+<li><a href="https://ainzlink.com" target="_blank" rel="noopener">AinzLink</a><span>Encurtador de links com QR Code e estatísticas.</span></li>
+<li><a href="https://smart-shipping.vercel.app" target="_blank" rel="noopener">Smart Shipping</a><span>Compartilhe arquivos por sessão, com QR Code.</span></li>
+<li><a href="https://controle-adois.vercel.app" target="_blank" rel="noopener">Controle a Dois</a><span>Organize receitas, despesas e contas, só ou em dupla.</span></li>
+</ul>
+</nav>
+<p>LupaNet, diagnóstico de Wi-Fi. Versão <span data-version>1.0.0</span>. As ilustrações usam dados fictícios.</p>
+<p class="credits">Feito por <a href="https://brianlucca.vercel.app/" target="_blank" rel="noopener">Brian Lucca</a> · <a href="https://github.com/Brianlucca" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/brian-lucca-cardozo" target="_blank" rel="noopener">LinkedIn</a> · Contato: <a href="mailto:brianlucca.dev@gmail.com">brianlucca.dev@gmail.com</a></p></footer>
+<div class="dock" hidden><p><b>LupaNet</b><small>Android, 96 MB, grátis</small></p><a class="btn small" data-apk href="https://github.com/Brianlucca/lupanet/releases/latest/download/lupanet.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a></div>
+</body>
+</html>
