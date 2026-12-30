@@ -20,7 +20,7 @@ A página consulta as releases de `Brianlucca/lupanet` no GitHub:
 
 Se o GitHub não responder ou não houver release, valem os valores de `config.js`.
 
-O tamanho do APK (cerca de 96 MB) está escrito no `index.html`: ajuste quando mudar.
+O tamanho do APK (cerca de 49 MB) está escrito no `index.html`: ajuste quando mudar.
 
 ## Contador de downloads
 
